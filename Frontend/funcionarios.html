@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CDP ID Gestão</title>
+  <link rel="stylesheet" href="funcionarios.css">
+  <script src="funcionarios.js"></script>
+</head>
+
+<body>
+  <div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2 class="sidebar-title">CDP ID Gestão</h2>
+      <nav class="sidebar-nav">
+        <ul class="nav-list">
+          <li><a href="#" onclick="window.location.href='painel-administrativo.html'; return false;" class="nav-link">Home</a></li>
+          <li><a href="#" class="nav-link">Funcionários</a></li>
+          <li><a href="#" class="nav-link">Setores</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Conteúdo principal -->
+    <main class="main-content">
+      <!-- barra de pesquisa -->
+      <div class="header-content">
+        <div class="search-container">
+          <input type="text" placeholder="Buscar" class="search-input">
+          <svg class="search-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"/></svg>
+        </div>
+        <div class="header-actions">
+        </div>
+      </div>
+      
+       <div class="table-wrapper">
+            <div class="table-scroll">
+                <table class="data-table">
+                    <thead class="table-header">
+                        <tr>
+                            <th class="table-head">
+                                Funcionário
+                            </th>
+                            <th class="table-head">
+                                ID
+                            </th>
+                            <th class="table-head">
+                                Setor
+                            </th>
+                            <th class="table-head">
+                                Email
+                            </th>
+                            <th class="table-head">
+                                Data de Cadastro
+                            </th>
+                            <th class="table-head">
+                                Ações
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody class="table-body" id="listaFuncionarios">
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Paginação -->
+            <div class="pagination">
+                <div class="pagination-info">
+                    <div class="pagination-text">
+                        Mostrando <span id="mostrandoDe">1</span> a <span id="mostrandoAte">10</span> de 
+                        <span id="totalRegistros">12</span> resultados
+                    </div>
+                    <div class="pagination-buttons">
+                        <button class="pagination-btn">Anterior</button>
+                        <button class="pagination-btn pagination-active">1</button>
+                        <button class="pagination-btn">2</button>
+                        <button class="pagination-btn">Próximo</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+  </div>
+</body>
+</html>

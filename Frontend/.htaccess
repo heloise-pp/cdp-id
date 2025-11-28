@@ -1,0 +1,9 @@
+RewriteEngine On
+
+# Redirecionar requisições para /api/ para o Backend
+RewriteRule ^api/(.*)$ ../Backend/api/$1 [L,QSA]
+
+# Se não for um arquivo existente, redirecionar para index.html
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.html [L,QSA]

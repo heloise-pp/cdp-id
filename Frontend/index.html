@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CDP Gestão</title>
+</head>
+<body>
+    <h1>Sistema CDP Gestão</h1>
+    <p>Backend configurado com sucesso!</p>
+    <ul>
+        <li><a href="painel-administrativo.html">Painel Administrativo</a></li>
+        <li><a href="funcionarios.html">Funcionários</a></li>
+        <li><a href="setores.html">Setores</a></li>
+    </ul>
+    
+    <h2>Teste da API:</h2>
+    <button onclick="testarAPI()">Testar API de Funcionários</button>
+    <div id="resultado"></div>
+
+    <script>
+    async function testarAPI() {
+        try {
+            const response = await fetch('/api/funcionarios.php');
+            const data = await response.json();
+            document.getElementById('resultado').innerHTML = 
+                'API funcionando! Resposta: ' + JSON.stringify(data);
+        } catch (error) {
+            document.getElementById('resultado').innerHTML = 
+                'Erro na API: ' + error;
+        }
+    }
+    </script>
+</body>
+</html>
